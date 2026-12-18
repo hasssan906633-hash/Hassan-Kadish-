@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تعليم Microsoft Word للمبتدئين</title>
+<style>
+body {
+font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+background-color: #f4f6f9;
+color: #222;
+margin: 0;
+padding: 0;
+line-height: 1.8;
+}
+header {
+background-color: #185abd;
+color: white;
+text-align: center;
+padding: 25px 15px;
+}
+header h1 {
+margin: 0;
+font-size: 28px;
+}
+header p {
+margin: 8px 0 0;
+font-size: 16px;
+opacity: 0.95;
+}
+.supervisor {
+display: inline-block;
+margin-top: 10px;
+background-color: rgba(255, 255, 255, 0.18);
+padding: 4px 16px;
+border-radius: 20px;
+font-size: 15px;
+font-weight: bold;
+}
+.container {
+max-width: 850px;
+margin: 25px auto;
+padding: 0 15px;
+}
+.card {
+background-color: white;
+border-radius: 8px;
+padding: 20px 25px;
+margin-bottom: 20px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+border-right: 5px solid #185abd;
+}
+h2 {
+color: #185abd;
+margin-top: 0;
+font-size: 22px;
+}
+ul {
+padding-right: 20px;
+}
+li {
+margin-bottom: 8px;
+}
+.img-box {
+text-align: center;
+margin: 18px 0 8px;
+background-color: #f9fbfe;
+border: 1px solid #d6e4f7;
+border-radius: 8px;
+padding: 12px;
+}
+.img-box svg {
+max-width: 100%;
+height: auto;
+}
+.img-caption {
+font-size: 13px;
+color: #555;
+margin-top: 6px;
+}
+table {
+width: 100%;
+border-collapse: collapse;
+margin-top: 10px;
+}
+th, td {
+border: 1px solid #ddd;
+padding: 10px;
+text-align: center;
+}
+th {
+background-color: #eaf1fb;
+color: #185abd;
+}
+.quiz-btn {
+background-color: #185abd;
+color: white;
+border: none;
+padding: 10px 18px;
+border-radius: 5px;
+cursor: pointer;
+font-size: 15px;
+margin-top: 10px;
+}
+.quiz-btn:hover {
+background-color: #103f85;
+}
+#answer {
+display: none;
+margin-top: 10px;
+padding: 10px;
+background-color: #e8f5e9;
+color: #1b5e20;
+border-radius: 5px;
+font-weight: bold;
+}
+footer {
+text-align: center;
+padding: 18px 15px;
+font-size: 14px;
+color: #555;
+margin-top: 20px;
+background-color: #eaf1fb;
+border-top: 1px solid #d0dff3;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>دليل تعلم Microsoft Word للمبتدئين</h1>
+<p>دورة تعليم الحاسوب / حسن كديش</p>
+<div class="supervisor">تحت إشراف الأستاذ: خالد حاضري</div>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>1. ما هو برنامج Microsoft Word؟</h2>
+<p>هو أشهر برنامج لكتابة وتنسيق المستندات النصية مثل الرسائل، التقارير، السير الذاتية، والبحوث. يتيح لك كتابة النصوص، إضافة الصور والجداول، ثم طباعتها أو حفظها كملف PDF.</p>
+
+<!-- صورة توضيحية 1: واجهة برنامج الوورد -->
+<div class="img-box">
+<svg viewBox="0 0 600 220" width="560" xmlns="http://www.w3.org/2000/svg">
+<!-- إطار النافذة -->
+<rect x="5" y="5" width="590" height="210" rx="8" fill="#ffffff" stroke="#185abd" stroke-width="2"/>
+<!-- شريط العنوان -->
+<rect x="5" y="5" width="590" height="32" rx="6" fill="#185abd"/>
+<text x="300" y="26" font-family="Tahoma, Arial" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">مستند1 - Microsoft Word</text>
+<!-- أيقونة W -->
+<rect x="558" y="10" width="24" height="22" rx="3" fill="#ffffff"/>
+<text x="570" y="26" font-family="Arial" font-size="14" fill="#185abd" text-anchor="middle" font-weight="bold">W</text>
+<!-- شريط التبويبات -->
+<rect x="6" y="37" width="588" height="26" fill="#eaf1fb"/>
+<text x="545" y="54" font-family="Tahoma, Arial" font-size="11" fill="#185abd" font-weight="bold">ملف</text>
+<text x="470" y="54" font-family="Tahoma, Arial" font-size="11" fill="#185abd" font-weight="bold">الشريط الرئيسي</text>
+<text x="395" y="54" font-family="Tahoma, Arial" font-size="11" fill="#444">إدراج</text>
+<text x="340" y="54" font-family="Tahoma, Arial" font-size="11" fill="#444">تصميم</text>
+<text x="285" y="54" font-family="Tahoma, Arial" font-size="11" fill="#444">تخطيط</text>
+<!-- شريط الأدوات -->
+<rect x="6" y="63" width="588" height="30" fill="#f5f8fc" stroke="#dce6f5"/>
+<rect x="480" y="69" width="90" height="18" rx="3" fill="#fff" stroke="#bbb"/>
+<text x="525" y="82" font-family="Tahoma, Arial" font-size="10" fill="#333" text-anchor="middle">Arial 14</text>
+<rect x="445" y="69" width="24" height="18" rx="3" fill="#dce6f5"/>
+<text x="457" y="82" font-family="Arial" font-size="11" fill="#185abd" text-anchor="middle" font-weight="bold">B</text>
+<rect x="415" y="69" width="24" height="18" rx="3" fill="#fff" stroke="#ccc"/>
+<text x="427" y="82" font-family="Arial" font-size="11" fill="#333" text-anchor="middle" font-style="italic">I</text>
+<rect x="385" y="69" width="24" height="18" rx="3" fill="#fff" stroke="#ccc"/>
+<text x="397" y="82" font-family="Arial" font-size="11" fill="#333" text-anchor="middle" text-decoration="underline">U</text>
+<!-- ورقة العمل -->
+<rect x="130" y="106" width="340" height="96" fill="#ffffff" stroke="#ccc"/>
+<line x1="200" y1="128" x2="450" y2="128" stroke="#185abd" stroke-width="3" stroke-linecap="round"/>
+<line x1="160" y1="148" x2="450" y2="148" stroke="#888" stroke-width="2" stroke-linecap="round"/>
+<line x1="185" y1="164" x2="450" y2="164" stroke="#888" stroke-width="2" stroke-linecap="round"/>
+<line x1="250" y1="180" x2="450" y2="180" stroke="#888" stroke-width="2" stroke-linecap="round"/>
+</svg>
+<div class="img-caption">شكل (1): توضيح بسيط لواجهة برنامج Microsoft Word وشريط الأدوات العلوي</div>
+</div>
+</div>
+
+<div class="card">
+<h2>2. خطوات إنشاء وحفظ أول مستند</h2>
+<ul>
+<li>افتح قائمة ابدأ (Start) واكتب <strong>Word</strong> ثم اضغط عليه.</li>
+<li>اختر <strong>مستند فارغ (Blank Document)</strong>.</li>
+<li>ابدأ الكتابة مباشرة، ولتغيير اتجاه الكتابة للعربية اضغط على أيقونة اتجاه النص من اليمين إلى اليسار.</li>
+<li>لحفظ الملف، اضغط على <strong>Ctrl + S</strong>، واختر المكان والاسم ثم اضغط <strong>حفظ</strong>.</li>
+</ul>
+
+<!-- صورة توضيحية 2: أزرار التنسيق الأساسية -->
+<div class="img-box">
+<svg viewBox="0 0 560 110" width="520" xmlns="http://www.w3.org/2000/svg">
+<rect x="10" y="10" width="540" height="90" rx="8" fill="#ffffff" stroke="#dce6f5" stroke-width="2"/>
+<!-- Bold -->
+<rect x="430" y="25" width="90" height="60" rx="6" fill="#eaf1fb" stroke="#185abd"/>
+<text x="475" y="55" font-family="Arial" font-size="22" fill="#185abd" text-anchor="middle" font-weight="bold">B</text>
+<text x="475" y="76" font-family="Tahoma, Arial" font-size="11" fill="#333" text-anchor="middle">خط عريض</text>
+<!-- Italic -->
+<rect x="315" y="25" width="90" height="60" rx="6" fill="#eaf1fb" stroke="#185abd"/>
+<text x="360" y="55" font-family="Arial" font-size="22" fill="#185abd" text-anchor="middle" font-style="italic">I</text>
+<text x="360" y="76" font-family="Tahoma, Arial" font-size="11" fill="#333" text-anchor="middle">خط مائل</text>
+<!-- Underline -->
+<rect x="200" y="25" width="90" height="60" rx="6" fill="#eaf1fb" stroke="#185abd"/>
+<text x="245" y="55" font-family="Arial" font-size="22" fill="#185abd" text-anchor="middle" text-decoration="underline">U</text>
+<text x="245" y="76" font-family="Tahoma, Arial" font-size="11" fill="#333" text-anchor="middle">تسطير</text>
+<!-- Align RTL -->
+<rect x="40" y="25" width="135" height="60" rx="6" fill="#e8f5e9" stroke="#2e7d32"/>
+<line x1="75" y1="40" x2="140" y2="40" stroke="#2e7d32" stroke-width="3"/>
+<line x1="95" y1="50" x2="140" y2="50" stroke="#2e7d32" stroke-width="3"/>
+<line x1="75" y1="60" x2="140" y2="60" stroke="#2e7d32" stroke-width="3"/>
+<text x="107" y="78" font-family="Tahoma, Arial" font-size="11" fill="#1b5e20" text-anchor="middle">محاذاة لليمين (للعربية)</text>
+</svg>
+<div class="img-caption">شكل (2): أهم أيقونات تنسيق النصوص العربية داخل الشريط الرئيسي</div>
+</div>
+</div>
+
+<div class="card">
+<h2>3. أهم اختصارات لوحة المفاتيح</h2>
+<table>
+<thead>
+<tr>
+<th>الاختصار</th>
+<th>الوظيفة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ctrl + S</strong></td>
+<td>حفظ المستند</td>
+</tr>
+<tr>
+<td><strong>Ctrl + C</strong></td>
+<td>نسخ النص المحدد</td>
+</tr>
+<tr>
+<td><strong>Ctrl + V</strong></td>
+<td>لصق النص المنسوخ</td>
+</tr>
+<tr>
+<td><strong>Ctrl + B</strong></td>
+<td>جعل الخط عريضًا (Bold)</td>
+</tr>
+<tr>
+<td><strong>Ctrl + Z</strong></td>
+<td>التراجع عن آخر خطوة</td>
+</tr>
+<tr>
+<td><strong>Ctrl + P</strong></td>
+<td>طباعة المستند</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="card">
+<h2>4. سؤال سريع للمراجعة</h2>
+<p>ما هو الاختصار المستخدم لحفظ ملف الوورد بسرعة؟</p>
+<button class="quiz-btn" onclick="showAnswer()">إظهار الإجابة</button>
+<div id="answer">الإجابة الصحيحة هي: Ctrl + S</div>
+</div>
+
+</div>
+
+<footer>
+<div>جميع الحقوق محفوظة © دورة تعليم الحاسوب / حسن كديش</div>
+<div><strong>تحت إشراف الأستاذ: خالد حاضري</strong></div>
+</footer>
+
+<script>
+function showAnswer() {
+var ans = document.getElementById("answer");
+ans.style.display = "block";
+}
+</script>
+
+</body>
+</html>
